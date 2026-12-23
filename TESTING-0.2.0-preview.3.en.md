@@ -1,0 +1,39 @@
+# Testing OPCTagLab 0.2.0-preview.3 on Windows x64
+
+Extract the entire ZIP into its own folder and run OPCTagLab.exe. The .NET runtime is included. Only connect to servers you have permission to test.
+
+## Run the sample
+
+1. Open Pump01.otlab in Workbench before starting the server. In Test bench choose Start server. The default endpoint is `opc.tcp://127.0.0.1:4841/OPCTagLab`. Local processes can read the test data anonymously without encryption.
+2. Return to Workbench, choose Discover, then Connect. If port 4841 is busy, choose a free port on the stopped bench and create a matching client profile.
+3. Check the session list. Start the generators and set FaultCode to 17 with Apply. Running should toggle every two seconds and Speed should ramp from 0 to 1500 rpm over ten seconds. Try pause, resume and reset.
+4. Set FaultCode to 17 again and restart the server. Check that the manual field and an independent OPC UA client both show 17. Reset should restore 0. External clients have read-only access.
+
+## Edit, import and save
+
+1. Stop the server. Create an Inputs folder and add Pressure with string ID Inputs.Pressure, Float, Ramp, limits 0 and 10 and a five-second period. Apply the changes. Double-click the row to try the 10, 30 and 60 second charts. Try an Int16 ramp from 0 to 1 and check both levels.
+2. In Workbench select the source table. In Test bench choose a destination folder and select From table. For a copy without an extra path prefix, select the root. Only healthy snapshots are preselected. A type mismatch must block the previous reading. Disconnect after opening the preview and verify that importing a stale snapshot fails. Reopen offline and select tags explicitly.
+3. Try Keep source NodeIds and URIs and Keep folders. Compare each path and address. The bench supports numeric, string, GUID and opaque IDs at namespace indices 2 through 64. Use local IDs for reserved indices, missing URIs or conflicting assignments. Try to reuse Pump01 index 2 with another URI. Check that the conflict blocks import. For an exact copy at index 2, use a separate project and remove the example tags first. Copy a full NodeId in the inspector and verify it after reopening. Disconnect and reconnect before applying a snapshot. The old snapshot should be blocked. Older projects and manually entered tags may lack browse paths.
+4. Try Select all, Clear all and Use default values. Give two checked rows the same identifier in one namespace. Both should show a conflict before import. Edit one ID or choose Skip conflicts. Cancel and verify that the bench is unchanged. Repeat and import the desired rows. Verify them with another local client.
+5. Apply edits and save the project. Disconnect, stop the server and reopen the file. Check the port, empty folders, tag addresses, units, initial values and generator settings. Nothing should start automatically. Runtime overrides do not replace configured initial values. Imported snapshots may contain sensitive process data. Keep a copy of older files before saving in the new format.
+
+## Workbench checks
+
+1. **Start the app.** Workbench should open with an empty table. Try both themes and resize the window. Check that labels are readable at your usual Windows display scale.
+2. **Connect.** Enter the server URL and select **Discover**. Check the endpoint and security mode. Before trusting a new certificate, verify its fingerprint with the server administrator through an independent channel.
+3. **Read and subscribe.** Expand a folder. With no boxes checked, both commands should be disabled. Check several changing tags, highlight a different row and select **Read once**. Only the checked tags should appear. Their values and timestamps should stay fixed. Select **Subscribe**. Values should now update. Both commands should preserve the check marks, and repeating them should leave each tag listed only once.
+4. **Check the selection scope.** Select a collapsed folder and choose **Select all**. Only its tags, including nested structure fields, should be checked. Repeat with one of two sibling structures. Only fields in that structure should be checked. Click an empty area of the tree to clear the row highlight while keeping the check marks. **Select all** should now check only visible tags. During a search, it should check only matching variables.
+5. **Remove rows.** Add several tags to a separate table. Click the first row, Shift-click the third, then Ctrl-click one more row. Choose **Remove**. Only those four rows should disappear. **Remove all** should clear this table and leave other tables and tree check marks intact. Return to the original table.
+6. **Inspect a signal.** Compare its value, type, units and timestamp with the server. The mini chart starts when you subscribe. A constant value should appear as a horizontal line during an active subscription.
+7. **Check trends.** Double-click a row, choose 5 minutes and select another tag below the chart. The chart should switch immediately and keep the same range. Press **Esc**. The selected row and inspector should show the same tag.
+8. **Reopen the project.** Save under a new name, disconnect and reopen the file. Keep a copy of older projects because saving upgrades the file format. Reconnect manually and check that subscriptions resume.
+
+## Known limitation
+
+A test with 1,000 tags at a 250 ms interval showed missed intermediate values. A flat chart does not rule out short pulses.
+
+## Reporting an issue
+
+Report problems to the project maintainer. Include the app and Windows versions, display resolution and scaling, language, theme, server software or PLC model, security mode, tag types and count where permitted. Describe the steps, expected and actual results, and how often the issue occurs.
+
+Only share screenshots and timestamped log excerpts if authorized. Redact addresses, user names and sensitive equipment details. Never share passwords or private keys.
