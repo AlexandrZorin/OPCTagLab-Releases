@@ -4,17 +4,21 @@
 
 ## English
 
-OPCTagLab is a portable, read-only OPC UA client for Windows x64. Use **Workbench** to browse server tags, read values and monitor live trends. You can also try **Test bench** with simulated signals without connecting to a PLC.
+OPCTagLab is a portable, read-only OPC UA client for Windows x64. Use **Workbench** to browse server tags, read values and monitor live trends. Use **Test bench** to run a local OPC UA server with manual values, ramps and toggles. Other clients on this PC can read the simulated signals. The app never writes to the source PLC.
 
 ### Download
 
-**[Download OPCTagLab 0.1.0-preview.12 for Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.1.0-preview.12/OPCTagLab-win-x64-0.1.0-preview.12.zip)**
+**[Download OPCTagLab 0.2.0-preview.3 for Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.3/OPCTagLab-win-x64-0.2.0-preview.3.zip)**
 
-[Release notes and SHA-256 checksum](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.1.0-preview.12) | [All releases](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Five-minute test guide](TESTING.en.md)
+[Release notes and SHA-256 checksum](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.3) | [All releases](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Test guide](TESTING-0.2.0-preview.3.en.md)
 
 1. Extract the entire ZIP into a separate folder.
 2. Run `OPCTagLab.exe`. Keep the DLL files next to it. The .NET runtime is included.
 3. The interface supports English and Russian. The app follows your system language and defaults to English for other languages.
+
+### Try the local server
+
+Open `Pump01.otlab` in Workbench first. Switch to Test bench, start the server, then return to Workbench and choose **Discover** and **Connect**. Stop the server and disconnect before opening a different project. Use **Save as** to keep a copy for older builds. Both English and Russian test guides are in the ZIP.
 
 ### Working with tags
 
@@ -32,17 +36,21 @@ This repository hosts ready-to-run builds. Under **Assets**, choose the file nam
 
 ## Русский
 
-Портативное приложение для Windows x64. Инженерный стол подключается к серверам OPC UA в режиме чтения. На вкладке "Стенд" можно изучить интерфейс на демонстрационных сигналах без подключения к ПЛК.
+Портативное приложение для Windows x64. Инженерный стол подключается к серверам OPC UA в режиме чтения. На вкладке "Стенд" можно запустить локальный OPC UA сервер с ручными значениями и генераторами Ramp и Toggle. Другие клиенты на этом ПК могут читать сигналы стенда. Приложение не записывает данные в ПЛК.
 
 ## Скачать
 
-**[Скачать OPCTagLab 0.1.0-preview.12 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.1.0-preview.12/OPCTagLab-win-x64-0.1.0-preview.12.zip)**
+**[Скачать OPCTagLab 0.2.0-preview.3 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.3/OPCTagLab-win-x64-0.2.0-preview.3.zip)**
 
-[Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.1.0-preview.12) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases)
+[Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.3) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Инструкция по проверке](TESTING-0.2.0-preview.3.ru.md)
 
 1. Распакуйте ZIP целиком в отдельную папку.
 2. Запустите `OPCTagLab.exe`. Оставьте DLL рядом с приложением. Устанавливать .NET отдельно не нужно.
 3. Откройте `TESTING.ru.md` из архива для пошаговой проверки.
+
+### Проверка локального сервера
+
+Сначала откройте `Pump01.otlab` на инженерном столе. На вкладке "Стенд" запустите сервер. Вернитесь на инженерный стол, нажмите "Найти точки" и "Подключить". Перед открытием другого проекта остановите сервер и отключите клиент. Используйте "Сохранить как", чтобы оставить копию для предыдущей версии.
 
 ## Работа с тегами
 
