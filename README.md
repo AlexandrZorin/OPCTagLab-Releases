@@ -4,9 +4,9 @@
 
 ## Скачать
 
-**[Скачать OPCTagLab 0.1.0-preview.11 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.1.0-preview.11/OPCTagLab-win-x64-0.1.0-preview.11.zip)**
+**[Скачать OPCTagLab 0.1.0-preview.12 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.1.0-preview.12/OPCTagLab-win-x64-0.1.0-preview.12.zip)**
 
-[Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.1.0-preview.11) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases)
+[Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.1.0-preview.12) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases)
 
 1. Распакуйте ZIP целиком в отдельную папку.
 2. Запустите `OPCTagLab.exe`. Оставьте DLL рядом с приложением. Устанавливать .NET отдельно не нужно.
@@ -15,6 +15,8 @@
 ## Работа с тегами
 
 Отметьте теги галочками и нажмите "Прочитать один раз" для разового чтения или "Подписаться" для обновления значений. Двойной щелчок по строке открывает график за 1, 5 или 15 минут.
+
+В таблице наблюдения используйте Shift для выделения диапазона и Ctrl для отдельных строк. Клавиша Delete удаляет выделенные строки. Кнопка "Удалить все" очищает текущую таблицу без подтверждения.
 
 Сборки предназначены для тестирования. При высокой нагрузке возможны пропуски промежуточных значений. Не используйте приложение для контроля аварийных сигналов.
 
