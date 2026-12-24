@@ -4,7 +4,7 @@
 
 ## English
 
-OPCTagLab is a portable, read-only OPC UA client for Windows x64. Use **Workbench** to browse server tags, read values and monitor live trends. Use **Test bench** to run a local OPC UA server with manual values, ramps, toggles and five new waveforms. Local clients can read simulated signals and write to manual tags explicitly marked RW. Access is anonymous and unencrypted. The app never writes to the source PLC.
+OPCTagLab is a portable, read-only OPC UA client for Windows x64. Use **Workbench** to browse server tags, read values and monitor live trends. Use **Test bench** to run a local OPC UA server with manual values, ramps, toggles and five additional waveforms. Local clients can read simulated signals and write to manual tags explicitly marked RW. Access is anonymous and unencrypted. The app never writes to the source PLC.
 
 ### Download
 
@@ -15,6 +15,27 @@ OPCTagLab is a portable, read-only OPC UA client for Windows x64. Use **Workbenc
 1. Extract the entire ZIP into a separate folder.
 2. Run `OPCTagLab.exe`. Keep the DLL files next to it. The .NET runtime is included.
 3. The interface supports English and Russian. The app follows your system language and defaults to English for other languages.
+
+### Feature status in 0.2.0-preview.7
+
+| Area | Available now | Not available in this build |
+|---|---|---|
+| Workbench | Endpoint discovery, certificate review, browsing, one-time reads, subscriptions, automatic reconnection | Writing to the source PLC, simultaneous connections to multiple source servers |
+| Monitoring | Multiple watch tables, bulk selection and removal, quality, timestamps, sparklines and detailed trends | CSV export, recording and playback |
+| Test bench | Local OPC UA server, folders, tag editor, read-only tags, optional writes to manual tags with a write log | Remote clients on other PCs, encrypted or authenticated access to the test server |
+| Simulation | Manual, Ramp, Toggle, Sine, Triangle, Sawtooth, Square, Random, waveform preview and reproducible noise for supported signals | Sequence, Pulse, Burst, Heartbeat, Counter, Random Walk, process response models and fault injection |
+| Projects | Save connection profiles, watch tables and bench settings in `.otlab` files | Automatic connection or server startup when opening a project |
+| Desktop | Portable Windows x64 build, English and Russian, dark and light themes | Linux and macOS builds, built-in help |
+
+#### Copying tags to the test bench
+
+1. Read or subscribe to tags in Workbench. Keep the desired watch table active.
+2. Stop the local server. In **Test bench**, select a destination folder and click **From table**. The preview lists the entire active table. Check the rows you want to copy.
+3. To retain the source layout, select **Keep folders** and **Keep source NodeIds and URIs**. Resolve conflicts or use local NodeIds. Check initial values, then click **Import**.
+
+**Supported bench types** are `Boolean`, `Int16`, `UInt16`, `Int32`, `UInt32`, `Float`, `Double` and `String`. Workbench can display other types, including `DateTime`. The bench cannot import or publish `DateTime`, `Byte`, `SByte`, `Int64`, `UInt64`, `Guid`, `ByteString`, arrays or structures as tag values.
+
+Import creates independent tags from a snapshot. Later PLC changes do not update them. When offline, check the default values or enter your own. Saved projects can contain real equipment values.
 
 ### Try the local server
 
@@ -42,7 +63,7 @@ This repository hosts ready-to-run builds. Under **Assets**, choose the file nam
 
 Портативное приложение для Windows x64. Инженерный стол подключается к серверам OPC UA в режиме чтения. На вкладке "Стенд" можно запустить локальный OPC UA сервер с ручными значениями и генераторами Ramp, Toggle, Sine, Triangle, Sawtooth, Square и Random. Другие клиенты на этом ПК могут читать сигналы стенда и менять ручные теги с явным разрешением RW. Доступ анонимный, без шифрования. Приложение не записывает данные в ПЛК.
 
-## Скачать
+### Скачать
 
 **[Скачать OPCTagLab 0.2.0-preview.7 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.7/OPCTagLab-win-x64-0.2.0-preview.7.zip)**
 
@@ -52,13 +73,34 @@ This repository hosts ready-to-run builds. Under **Assets**, choose the file nam
 2. Запустите `OPCTagLab.exe`. Оставьте DLL рядом с приложением. Устанавливать .NET отдельно не нужно.
 3. Откройте `TESTING.ru.md` из архива для пошаговой проверки.
 
+### Возможности версии 0.2.0-preview.7
+
+| Раздел | Уже работает | В этой сборке недоступно |
+|---|---|---|
+| Инженерный стол | Поиск точек подключения, проверка сертификата, просмотр дерева, разовое чтение, подписки, автоматическое переподключение | Запись в исходный ПЛК, одновременное подключение к нескольким серверам-источникам |
+| Наблюдение | Несколько таблиц, массовый выбор и удаление, качество, временные метки, мини-графики и подробные графики | Экспорт CSV, запись и воспроизведение истории |
+| Стенд | Локальный OPC UA сервер, папки, редактор тегов, режим чтения, разрешение записи в ручные теги и журнал записи | Доступ с других ПК, шифрование и проверка учетных данных на сервере стенда |
+| Симуляция | Manual, Ramp, Toggle, Sine, Triangle, Sawtooth, Square, Random, предпросмотр и воспроизводимый шум для поддерживаемых сигналов | Sequence, Pulse, Burst, Heartbeat, Counter, Random Walk, модели отклика процессов и имитация неисправностей |
+| Проекты | Сохранение профилей подключения, таблиц наблюдения и настроек стенда в файле `.otlab` | Автоматическое подключение или запуск сервера при открытии проекта |
+| Приложение | Портативная сборка Windows x64, русский и английский языки, темная и светлая темы | Сборки Linux и macOS, встроенная справка |
+
+#### Как скопировать теги на стенд
+
+1. На инженерном столе прочитайте теги или подпишитесь на них. Оставьте открытой нужную таблицу наблюдения.
+2. Остановите локальный сервер. На вкладке **Стенд** выберите папку назначения и нажмите **Из таблицы**. В предпросмотр попадет вся активная таблица. Отметьте галочками нужные строки.
+3. Для переноса исходной структуры включите **Сохранить папки** и **Исходные NodeId и URI**. Устраните конфликты или используйте локальные NodeId. Проверьте начальные значения и нажмите **Перенести**.
+
+**Стенд поддерживает восемь типов**. Это `Boolean`, `Int16`, `UInt16`, `Int32`, `UInt32`, `Float`, `Double` и `String`. Инженерный стол может показывать и другие типы, включая `DateTime`. Стенд пока не может импортировать и публиковать значения типов `DateTime`, `Byte`, `SByte`, `Int64`, `UInt64`, `Guid`, `ByteString`, массивы и структуры целиком.
+
+При переносе создаются независимые теги со снимком значений. Дальнейшие изменения на ПЛК не передаются на стенд. При переносе без подключения проверьте значения по умолчанию или введите свои. В сохраненный проект могут попасть реальные данные оборудования.
+
 ### Проверка локального сервера
 
 Откройте на инженерном столе `Waves.otlab` с шестью сигналами или `Pump01.otlab` с примером насоса. Проекты с новыми генераторами используют формат 4. На вкладке "Стенд" запустите сервер. Вернитесь на инженерный стол, нажмите "Найти точки" и "Подключить". Перед открытием другого проекта остановите сервер и отключите клиент. Используйте "Сохранить как", чтобы оставить копию для предыдущей версии.
 
 Для проверки записи остановите сервер, выберите FaultCode, включите **Разрешить запись (ReadWrite)**, задайте границы 0 и 100 и нажмите **Применить**. Запустите сервер. Запишите UInt16 из другого локального клиента и откройте **Журнал записи**. Новые и импортированные теги по умолчанию доступны для чтения.
 
-## Работа с тегами
+### Работа с тегами
 
 Если не удалось загрузить Objects, нажмите "Повторить загрузку дерева" в текущем сеансе. Проекты открываются и сохраняются в фоне. Во время сохранения подписки обновляются, а более поздние правки остаются отмеченными как несохраненные.
 
@@ -68,7 +110,7 @@ This repository hosts ready-to-run builds. Under **Assets**, choose the file nam
 
 Сборки предназначены для тестирования. При высокой нагрузке возможны пропуски промежуточных значений. Не используйте приложение для контроля аварийных сигналов.
 
-## Обратная связь
+### Обратная связь
 
 [Сообщить об ошибке](https://github.com/AlexandrZorin/OPCTagLab-Releases/issues/new). Укажите версию программы, версию Windows и шаги для воспроизведения. Обсуждения публичные. Удалите из примеров адреса оборудования, названия объектов и другие конфиденциальные данные.
 
