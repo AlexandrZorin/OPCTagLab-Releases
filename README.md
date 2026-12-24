@@ -4,13 +4,13 @@
 
 ## English
 
-OPCTagLab is a portable, read-only OPC UA client for Windows x64. Use **Workbench** to browse server tags, read values and monitor live trends. Use **Test bench** to run a local OPC UA server with manual values, ramps and toggles. Local clients can read simulated signals and write to manual tags explicitly marked RW. Access is anonymous and unencrypted. The app never writes to the source PLC.
+OPCTagLab is a portable, read-only OPC UA client for Windows x64. Use **Workbench** to browse server tags, read values and monitor live trends. Use **Test bench** to run a local OPC UA server with manual values, ramps, toggles and five new waveforms. Local clients can read simulated signals and write to manual tags explicitly marked RW. Access is anonymous and unencrypted. The app never writes to the source PLC.
 
 ### Download
 
-**[Download OPCTagLab 0.2.0-preview.5 for Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.5/OPCTagLab-win-x64-0.2.0-preview.5.zip)**
+**[Download OPCTagLab 0.2.0-preview.6 for Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.6/OPCTagLab-win-x64-0.2.0-preview.6.zip)**
 
-[Release notes and SHA-256 checksum](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.5) | [All releases](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Test guide](TESTING-0.2.0-preview.5.en.md)
+[Release notes and SHA-256 checksum](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.6) | [All releases](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Test guide](TESTING-0.2.0-preview.6.en.md)
 
 1. Extract the entire ZIP into a separate folder.
 2. Run `OPCTagLab.exe`. Keep the DLL files next to it. The .NET runtime is included.
@@ -18,7 +18,7 @@ OPCTagLab is a portable, read-only OPC UA client for Windows x64. Use **Workbenc
 
 ### Try the local server
 
-Open `Pump01.otlab` in Workbench first. Switch to Test bench, start the server, then return to Workbench and choose **Discover** and **Connect**. Stop the server and disconnect before opening a different project. Use **Save as** to keep a copy for older builds. Both English and Russian test guides are in the ZIP.
+Open `Waves.otlab` in Workbench for six simulated tags or `Pump01.otlab` for the basic pump example. Projects with new generators require file format 4. Switch to Test bench, start the server, then return to Workbench and choose **Discover** and **Connect**. Stop the server and disconnect before opening a different project. Use **Save as** to keep a copy for older builds. Both English and Russian test guides are in the ZIP.
 
 To try writes, stop the test server, select FaultCode, enable **Allow writes (ReadWrite)**, choose limits 0 and 100 and click **Apply**. Restart the server. Write a UInt16 from another local client and check **Write log**. New and imported tags are read-only by default.
 
@@ -38,13 +38,13 @@ This repository hosts ready-to-run builds. Under **Assets**, choose the file nam
 
 ## Русский
 
-Портативное приложение для Windows x64. Инженерный стол подключается к серверам OPC UA в режиме чтения. На вкладке "Стенд" можно запустить локальный OPC UA сервер с ручными значениями и генераторами Ramp и Toggle. Другие клиенты на этом ПК могут читать сигналы стенда и менять ручные теги с явным разрешением RW. Доступ анонимный, без шифрования. Приложение не записывает данные в ПЛК.
+Портативное приложение для Windows x64. Инженерный стол подключается к серверам OPC UA в режиме чтения. На вкладке "Стенд" можно запустить локальный OPC UA сервер с ручными значениями и генераторами Ramp, Toggle, Sine, Triangle, Sawtooth, Square и Random. Другие клиенты на этом ПК могут читать сигналы стенда и менять ручные теги с явным разрешением RW. Доступ анонимный, без шифрования. Приложение не записывает данные в ПЛК.
 
 ## Скачать
 
-**[Скачать OPCTagLab 0.2.0-preview.5 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.5/OPCTagLab-win-x64-0.2.0-preview.5.zip)**
+**[Скачать OPCTagLab 0.2.0-preview.6 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.6/OPCTagLab-win-x64-0.2.0-preview.6.zip)**
 
-[Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.5) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Инструкция по проверке](TESTING-0.2.0-preview.5.ru.md)
+[Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.6) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Инструкция по проверке](TESTING-0.2.0-preview.6.ru.md)
 
 1. Распакуйте ZIP целиком в отдельную папку.
 2. Запустите `OPCTagLab.exe`. Оставьте DLL рядом с приложением. Устанавливать .NET отдельно не нужно.
@@ -52,7 +52,7 @@ This repository hosts ready-to-run builds. Under **Assets**, choose the file nam
 
 ### Проверка локального сервера
 
-Сначала откройте `Pump01.otlab` на инженерном столе. На вкладке "Стенд" запустите сервер. Вернитесь на инженерный стол, нажмите "Найти точки" и "Подключить". Перед открытием другого проекта остановите сервер и отключите клиент. Используйте "Сохранить как", чтобы оставить копию для предыдущей версии.
+Откройте на инженерном столе `Waves.otlab` с шестью сигналами или `Pump01.otlab` с примером насоса. Проекты с новыми генераторами используют формат 4. На вкладке "Стенд" запустите сервер. Вернитесь на инженерный стол, нажмите "Найти точки" и "Подключить". Перед открытием другого проекта остановите сервер и отключите клиент. Используйте "Сохранить как", чтобы оставить копию для предыдущей версии.
 
 Для проверки записи остановите сервер, выберите FaultCode, включите **Разрешить запись (ReadWrite)**, задайте границы 0 и 100 и нажмите **Применить**. Запустите сервер. Запишите UInt16 из другого локального клиента и откройте **Журнал записи**. Новые и импортированные теги по умолчанию доступны для чтения.
 
