@@ -8,9 +8,9 @@ OPCTagLab is a portable, read-only OPC UA client for Windows x64. Use **Workbenc
 
 ### Download
 
-**[Download OPCTagLab 0.2.0-preview.6 for Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.6/OPCTagLab-win-x64-0.2.0-preview.6.zip)**
+**[Download OPCTagLab 0.2.0-preview.7 for Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.7/OPCTagLab-win-x64-0.2.0-preview.7.zip)**
 
-[Release notes and SHA-256 checksum](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.6) | [All releases](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Test guide](TESTING-0.2.0-preview.6.en.md)
+[Release notes and SHA-256 checksum](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.7) | [All releases](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Test guide](TESTING-0.2.0-preview.7.en.md)
 
 1. Extract the entire ZIP into a separate folder.
 2. Run `OPCTagLab.exe`. Keep the DLL files next to it. The .NET runtime is included.
@@ -23,6 +23,8 @@ Open `Waves.otlab` in Workbench for six simulated tags or `Pump01.otlab` for the
 To try writes, stop the test server, select FaultCode, enable **Allow writes (ReadWrite)**, choose limits 0 and 100 and click **Apply**. Restart the server. Write a UInt16 from another local client and check **Write log**. New and imported tags are read-only by default.
 
 ### Working with tags
+
+If browsing Objects fails, click **Retry loading tree** in the same session. Projects open and save in the background. While saving, subscriptions stay active and later edits remain marked as unsaved.
 
 Check the boxes next to the tags you want. Choose **Read once** for a single reading or **Subscribe** for live updates. Double-click a row to view a 1, 5 or 15 minute trend.
 
@@ -42,9 +44,9 @@ This repository hosts ready-to-run builds. Under **Assets**, choose the file nam
 
 ## Скачать
 
-**[Скачать OPCTagLab 0.2.0-preview.6 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.6/OPCTagLab-win-x64-0.2.0-preview.6.zip)**
+**[Скачать OPCTagLab 0.2.0-preview.7 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.7/OPCTagLab-win-x64-0.2.0-preview.7.zip)**
 
-[Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.6) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Инструкция по проверке](TESTING-0.2.0-preview.6.ru.md)
+[Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.7) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Инструкция по проверке](TESTING-0.2.0-preview.7.ru.md)
 
 1. Распакуйте ZIP целиком в отдельную папку.
 2. Запустите `OPCTagLab.exe`. Оставьте DLL рядом с приложением. Устанавливать .NET отдельно не нужно.
@@ -57,6 +59,8 @@ This repository hosts ready-to-run builds. Under **Assets**, choose the file nam
 Для проверки записи остановите сервер, выберите FaultCode, включите **Разрешить запись (ReadWrite)**, задайте границы 0 и 100 и нажмите **Применить**. Запустите сервер. Запишите UInt16 из другого локального клиента и откройте **Журнал записи**. Новые и импортированные теги по умолчанию доступны для чтения.
 
 ## Работа с тегами
+
+Если не удалось загрузить Objects, нажмите "Повторить загрузку дерева" в текущем сеансе. Проекты открываются и сохраняются в фоне. Во время сохранения подписки обновляются, а более поздние правки остаются отмеченными как несохраненные.
 
 Отметьте теги галочками и нажмите "Прочитать один раз" для разового чтения или "Подписаться" для обновления значений. Двойной щелчок по строке открывает график за 1, 5 или 15 минут.
 
