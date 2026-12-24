@@ -1,6 +1,14 @@
-# Testing OPCTagLab 0.2.0-preview.7 on Windows x64
+# Testing OPCTagLab 0.2.0-preview.8 on Windows x64
 
 Extract the entire ZIP into its own folder and run OPCTagLab.exe. The .NET runtime is included. Only connect to servers you have permission to test.
+
+## Help and panels in preview.8
+
+1. Without internet access, press F1 in Workbench. Keep help open alongside the app and follow Quick start using Pump01.otlab. Click ? on Test bench. Only one help window should be open. In Import tags, find the explanation for DateTime and follow the link to Generators.
+2. Change the language and theme. Check the current article, tables and links. Navigate the tree with the arrow keys and scroll with Page Up and Page Down. Press Esc in help. Subscriptions and simulation should continue.
+3. With a subscription running, check a tag and select a row. Drag both side dividers and the horizontal divider above Recent events. Hide all three areas using Panels. On a wide window also try the three toolbar buttons. The table should fill the space without losing check marks or selection.
+4. Choose Panels, then Columns and hide Trend. Create a second table, save a copy of the project and restart. Check panel and column visibility. Open the copy and check the active table. Restore the panels, verify sizes and choose Reset layout. Test bench should keep its own layout.
+5. Repeat at 1366x768 and 100%, then at 1920x1080 and 150%. In a narrow window switch side panels from the menu. Check that the table remains usable when resizing.
 
 ## Browsing and projects in preview.7
 

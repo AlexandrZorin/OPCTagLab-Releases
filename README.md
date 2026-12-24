@@ -8,15 +8,19 @@ OPCTagLab is a portable, read-only OPC UA client for Windows x64. Use **Workbenc
 
 ### Download
 
-**[Download OPCTagLab 0.2.0-preview.7 for Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.7/OPCTagLab-win-x64-0.2.0-preview.7.zip)**
+**[Download OPCTagLab 0.2.0-preview.8 for Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.8/OPCTagLab-win-x64-0.2.0-preview.8.zip)**
 
-[Release notes and SHA-256 checksum](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.7) | [All releases](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Test guide](TESTING-0.2.0-preview.7.en.md)
+[Release notes and SHA-256 checksum](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.8) | [All releases](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Test guide](TESTING-0.2.0-preview.8.en.md)
 
 1. Extract the entire ZIP into a separate folder.
 2. Run `OPCTagLab.exe`. Keep the DLL files next to it. The .NET runtime is included.
 3. The interface supports English and Russian. The app follows your system language and defaults to English for other languages.
 
-### Feature status in 0.2.0-preview.7
+### Offline help and layout
+
+Press **F1** or click **?** for 10 offline topics in your interface language. Follow **Quick start** to run Pump01 without a PLC. Use **Panels** to hide or restore side panels and recent events. Drag dividers to resize them. Choose **Columns** to adjust the watch table or **Reset layout** to restore defaults.
+
+### Feature status in 0.2.0-preview.8
 
 | Area | Available now | Not available in this build |
 |---|---|---|
@@ -24,8 +28,8 @@ OPCTagLab is a portable, read-only OPC UA client for Windows x64. Use **Workbenc
 | Monitoring | Multiple watch tables, bulk selection and removal, quality, timestamps, sparklines and detailed trends | CSV export, recording and playback |
 | Test bench | Local OPC UA server, folders, tag editor, read-only tags, optional writes to manual tags with a write log | Remote clients on other PCs, encrypted or authenticated access to the test server |
 | Simulation | Manual, Ramp, Toggle, Sine, Triangle, Sawtooth, Square, Random, waveform preview and reproducible noise for supported signals | Sequence, Pulse, Burst, Heartbeat, Counter, Random Walk, process response models and fault injection |
-| Projects | Save connection profiles, watch tables and bench settings in `.otlab` files | Automatic connection or server startup when opening a project |
-| Desktop | Portable Windows x64 build, English and Russian, dark and light themes | Linux and macOS builds, built-in help |
+| Projects | Save connection profiles, watch tables, the active table in each profile and bench settings in `.otlab` files | Automatic connection or server startup when opening a project |
+| Desktop | Portable Windows x64 build, English and Russian, dark and light themes, offline help and adjustable panels | Linux and macOS builds, help search and context-sensitive help |
 
 #### Copying tags to the test bench
 
@@ -65,15 +69,19 @@ This repository hosts ready-to-run builds. Under **Assets**, choose the file nam
 
 ### Скачать
 
-**[Скачать OPCTagLab 0.2.0-preview.7 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.7/OPCTagLab-win-x64-0.2.0-preview.7.zip)**
+**[Скачать OPCTagLab 0.2.0-preview.8 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.8/OPCTagLab-win-x64-0.2.0-preview.8.zip)**
 
-[Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.7) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Инструкция по проверке](TESTING-0.2.0-preview.7.ru.md)
+[Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.8) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Инструкция по проверке](TESTING-0.2.0-preview.8.ru.md)
 
 1. Распакуйте ZIP целиком в отдельную папку.
 2. Запустите `OPCTagLab.exe`. Оставьте DLL рядом с приложением. Устанавливать .NET отдельно не нужно.
 3. Откройте `TESTING.ru.md` из архива для пошаговой проверки.
 
-### Возможности версии 0.2.0-preview.7
+### Справка и настройка окна
+
+Нажмите **F1** или **?**, чтобы открыть 10 статей на языке интерфейса. Пройдите **Быстрый старт** с Pump01 без ПЛК. В меню **Панели** можно скрыть и вернуть боковые панели и последние события. Размеры меняются перетаскиванием границ. Выберите **Колонки** для настройки таблицы или **Сбросить раскладку** для возврата к исходному виду.
+
+### Возможности версии 0.2.0-preview.8
 
 | Раздел | Уже работает | В этой сборке недоступно |
 |---|---|---|
@@ -81,8 +89,8 @@ This repository hosts ready-to-run builds. Under **Assets**, choose the file nam
 | Наблюдение | Несколько таблиц, массовый выбор и удаление, качество, временные метки, мини-графики и подробные графики | Экспорт CSV, запись и воспроизведение истории |
 | Стенд | Локальный OPC UA сервер, папки, редактор тегов, режим чтения, разрешение записи в ручные теги и журнал записи | Доступ с других ПК, шифрование и проверка учетных данных на сервере стенда |
 | Симуляция | Manual, Ramp, Toggle, Sine, Triangle, Sawtooth, Square, Random, предпросмотр и воспроизводимый шум для поддерживаемых сигналов | Sequence, Pulse, Burst, Heartbeat, Counter, Random Walk, модели отклика процессов и имитация неисправностей |
-| Проекты | Сохранение профилей подключения, таблиц наблюдения и настроек стенда в файле `.otlab` | Автоматическое подключение или запуск сервера при открытии проекта |
-| Приложение | Портативная сборка Windows x64, русский и английский языки, темная и светлая темы | Сборки Linux и macOS, встроенная справка |
+| Проекты | Сохранение профилей подключения, таблиц наблюдения, выбора активной таблицы каждого профиля и настроек стенда в файле `.otlab` | Автоматическое подключение или запуск сервера при открытии проекта |
+| Приложение | Портативная сборка Windows x64, русский и английский языки, темная и светлая темы, встроенная справка и настройка панелей | Сборки Linux и macOS, поиск по справке и контекстная помощь |
 
 #### Как скопировать теги на стенд
 
