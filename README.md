@@ -8,9 +8,9 @@ OPCTagLab is a portable, read-only OPC UA client for Windows x64. Use **Workbenc
 
 ### Download
 
-**[Download OPCTagLab 0.2.0-preview.4 for Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.4/OPCTagLab-win-x64-0.2.0-preview.4.zip)**
+**[Download OPCTagLab 0.2.0-preview.5 for Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.5/OPCTagLab-win-x64-0.2.0-preview.5.zip)**
 
-[Release notes and SHA-256 checksum](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.4) | [All releases](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Test guide](TESTING-0.2.0-preview.4.en.md)
+[Release notes and SHA-256 checksum](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.5) | [All releases](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Test guide](TESTING-0.2.0-preview.5.en.md)
 
 1. Extract the entire ZIP into a separate folder.
 2. Run `OPCTagLab.exe`. Keep the DLL files next to it. The .NET runtime is included.
@@ -42,9 +42,9 @@ This repository hosts ready-to-run builds. Under **Assets**, choose the file nam
 
 ## Скачать
 
-**[Скачать OPCTagLab 0.2.0-preview.4 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.4/OPCTagLab-win-x64-0.2.0-preview.4.zip)**
+**[Скачать OPCTagLab 0.2.0-preview.5 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.5/OPCTagLab-win-x64-0.2.0-preview.5.zip)**
 
-[Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.4) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Инструкция по проверке](TESTING-0.2.0-preview.4.ru.md)
+[Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.5) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Инструкция по проверке](TESTING-0.2.0-preview.5.ru.md)
 
 1. Распакуйте ZIP целиком в отдельную папку.
 2. Запустите `OPCTagLab.exe`. Оставьте DLL рядом с приложением. Устанавливать .NET отдельно не нужно.
