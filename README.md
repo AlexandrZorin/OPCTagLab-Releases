@@ -8,19 +8,25 @@ OPCTagLab is a portable, read-only OPC UA client for Windows x64. Use **Workbenc
 
 ### Download
 
-**[Download OPCTagLab 0.2.0-preview.8 for Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.8/OPCTagLab-win-x64-0.2.0-preview.8.zip)**
+**[Download OPCTagLab 0.2.0-preview.9 for Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.9/OPCTagLab-win-x64-0.2.0-preview.9.zip)**
 
-[Release notes and SHA-256 checksum](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.8) | [All releases](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Test guide](TESTING-0.2.0-preview.8.en.md)
+[Release notes and SHA-256 checksum](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.9) | [All releases](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Test guide](TESTING-0.2.0-preview.9.en.md)
 
 1. Extract the entire ZIP into a separate folder.
 2. Run `OPCTagLab.exe`. Keep the DLL files next to it. The .NET runtime is included.
 3. The interface supports English and Russian. The app follows your system language and defaults to English for other languages.
 
+### Test bench settings
+
+On **Test bench**, select a row and open **Tag** or **Simulation** on the right. Right-click a row to open either editor in a separate window. Stop the server to change generator settings, then click **Apply**.
+
+Click **Start simulation** to animate signals. Starting the OPC UA server alone leaves a stopped simulation idle. Chart hints explain manual values and pauses. Try Pressure and Valve in Waves.otlab.
+
 ### Offline help and layout
 
 Press **F1** or click **?** for 10 offline topics in your interface language. Follow **Quick start** to run Pump01 without a PLC. Use **Panels** to hide or restore side panels and recent events. Drag dividers to resize them. Choose **Columns** to adjust the watch table or **Reset layout** to restore defaults.
 
-### Feature status in 0.2.0-preview.8
+### Feature status in 0.2.0-preview.9
 
 | Area | Available now | Not available in this build |
 |---|---|---|
@@ -43,7 +49,7 @@ Import creates independent tags from a snapshot. Later PLC changes do not update
 
 ### Try the local server
 
-Open `Waves.otlab` in Workbench for six simulated tags or `Pump01.otlab` for the basic pump example. Projects with new generators require file format 4. Switch to Test bench, start the server, then return to Workbench and choose **Discover** and **Connect**. Stop the server and disconnect before opening a different project. Use **Save as** to keep a copy for older builds. Both English and Russian test guides are in the ZIP.
+Open `Waves.otlab` in Workbench for six simulated tags or `Pump01.otlab` for the basic pump example. Projects with new generators require file format 4. Switch to Test bench, click **Start simulation**, start the server, then return to Workbench and choose **Discover** and **Connect**. Stop the server and disconnect before opening a different project. Use **Save as** to keep a copy for older builds. Both English and Russian test guides are in the ZIP.
 
 To try writes, stop the test server, select FaultCode, enable **Allow writes (ReadWrite)**, choose limits 0 and 100 and click **Apply**. Restart the server. Write a UInt16 from another local client and check **Write log**. New and imported tags are read-only by default.
 
@@ -69,19 +75,25 @@ This repository hosts ready-to-run builds. Under **Assets**, choose the file nam
 
 ### Скачать
 
-**[Скачать OPCTagLab 0.2.0-preview.8 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.8/OPCTagLab-win-x64-0.2.0-preview.8.zip)**
+**[Скачать OPCTagLab 0.2.0-preview.9 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.9/OPCTagLab-win-x64-0.2.0-preview.9.zip)**
 
-[Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.8) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Инструкция по проверке](TESTING-0.2.0-preview.8.ru.md)
+[Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.9) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Инструкция по проверке](TESTING-0.2.0-preview.9.ru.md)
 
 1. Распакуйте ZIP целиком в отдельную папку.
 2. Запустите `OPCTagLab.exe`. Оставьте DLL рядом с приложением. Устанавливать .NET отдельно не нужно.
 3. Откройте `TESTING.ru.md` из архива для пошаговой проверки.
 
+### Настройки стенда
+
+На вкладке **Стенд** выберите строку и откройте **Тег** или **Симуляция** справа. Чтобы открыть настройки в отдельном окне, щелкните строку правой кнопкой мыши. Для изменения параметров генератора остановите сервер, внесите изменения и нажмите **Применить**.
+
+Нажмите **Запустить симуляцию**, чтобы сигналы начали меняться. Запуск сервера OPC UA сам по себе не запускает симуляцию. Подсказки у графика поясняют ручной режим и паузы. Попробуйте Pressure и Valve из Waves.otlab.
+
 ### Справка и настройка окна
 
 Нажмите **F1** или **?**, чтобы открыть 10 статей на языке интерфейса. Пройдите **Быстрый старт** с Pump01 без ПЛК. В меню **Панели** можно скрыть и вернуть боковые панели и последние события. Размеры меняются перетаскиванием границ. Выберите **Колонки** для настройки таблицы или **Сбросить раскладку** для возврата к исходному виду.
 
-### Возможности версии 0.2.0-preview.8
+### Возможности версии 0.2.0-preview.9
 
 | Раздел | Уже работает | В этой сборке недоступно |
 |---|---|---|
@@ -104,7 +116,7 @@ This repository hosts ready-to-run builds. Under **Assets**, choose the file nam
 
 ### Проверка локального сервера
 
-Откройте на инженерном столе `Waves.otlab` с шестью сигналами или `Pump01.otlab` с примером насоса. Проекты с новыми генераторами используют формат 4. На вкладке "Стенд" запустите сервер. Вернитесь на инженерный стол, нажмите "Найти точки" и "Подключить". Перед открытием другого проекта остановите сервер и отключите клиент. Используйте "Сохранить как", чтобы оставить копию для предыдущей версии.
+Откройте на инженерном столе `Waves.otlab` с шестью сигналами или `Pump01.otlab` с примером насоса. Проекты с новыми генераторами используют формат 4. На вкладке "Стенд" нажмите "Запустить симуляцию" и запустите сервер. Вернитесь на инженерный стол, нажмите "Найти точки" и "Подключить". Перед открытием другого проекта остановите сервер и отключите клиент. Используйте "Сохранить как", чтобы оставить копию для предыдущей версии.
 
 Для проверки записи остановите сервер, выберите FaultCode, включите **Разрешить запись (ReadWrite)**, задайте границы 0 и 100 и нажмите **Применить**. Запустите сервер. Запишите UInt16 из другого локального клиента и откройте **Журнал записи**. Новые и импортированные теги по умолчанию доступны для чтения.
 

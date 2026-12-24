@@ -1,6 +1,13 @@
-# Testing OPCTagLab 0.2.0-preview.8 on Windows x64
+# Testing OPCTagLab 0.2.0-preview.9 on Windows x64
 
 Extract the entire ZIP into its own folder and run OPCTagLab.exe. The .NET runtime is included. Only connect to servers you have permission to test.
+
+## Test bench settings in preview.9
+
+1. Open Waves.otlab with the server stopped. Select Pressure on Test bench. Set amplitude to 3 and offset to 5 on Simulation. Check the range from 2 to 8. Click Apply.
+2. Select multiple rows. Right-click Valve, choose Tag settings, check the name and press Esc. Check that the selection and previous draft are intact. Hide Properties and right-click Valve to open Simulation settings.
+3. For Boolean Square set period to 4 seconds, phase to 0 and duty cycle to 25%. Amplitude should be hidden. Click Apply. Double-click Valve and select 10 seconds. Start only the server. Check the chart hint and read-only generator settings.
+4. Click Start simulation. Expect 1 second True and 3 seconds False. Check both global and individual pause hints. Repeat in a narrow window and in the other language.
 
 ## Help and panels in preview.8
 
@@ -30,7 +37,7 @@ Projects using new generators require file format 4. Keep a copy for older build
 
 1. Open Pump01.otlab in Workbench before starting the server. In Test bench choose Start server. The default endpoint is `opc.tcp://127.0.0.1:4841/OPCTagLab`. Local processes can read the test data anonymously without encryption.
 2. Return to Workbench, choose Discover, then Connect. If port 4841 is busy, choose a free port on the stopped bench and create a matching client profile.
-3. Check the session list. Start the generators and set FaultCode to 17 with Apply. Running should toggle every two seconds and Speed should ramp from 0 to 1500 rpm over ten seconds. Try pause, resume and reset.
+3. Check the session list. Click Start simulation and set FaultCode to 17 with Apply. Running should toggle every two seconds and Speed should ramp from 0 to 1500 rpm over ten seconds. Try pause, resume and reset.
 4. Set FaultCode to 17 again and restart the server. Check that the manual field and an independent OPC UA client both show 17. Reset should restore 0. The sample tags are read-only by default.
 
 ## Test external writes
