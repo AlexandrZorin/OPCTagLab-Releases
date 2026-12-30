@@ -6,11 +6,19 @@
 
 OPCTagLab is a portable, read-only OPC UA client for Windows x64. Use **Workbench** to browse server tags, read values and monitor live trends. Use **Test bench** to run a local OPC UA server with manual values, ramps, toggles and five additional waveforms. Local clients can read simulated signals and write to manual tags explicitly marked RW. Access is anonymous and unencrypted. The app never writes to the source PLC.
 
-### Download
+### Which version should I download?
+
+**0.2.0-preview.9 remains the primary build for user testing.** User testing is still in progress. Choose this build for routine client and test bench checks.
 
 **[Download OPCTagLab 0.2.0-preview.9 for Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.9/OPCTagLab-win-x64-0.2.0-preview.9.zip)**
 
 [Release notes and SHA-256 checksum](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.9) | [All releases](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Test guide](TESTING-0.2.0-preview.9.en.md)
+
+**0.3.0-preview.1 is under development.** Choose it to test help search, context-sensitive F1 and illustrations. Extract it separately and use copies of projects.
+
+[Download 0.3.0-preview.1 for Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.3.0-preview.1/OPCTagLab-win-x64-0.3.0-preview.1.zip) | [Release notes and SHA-256](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.3.0-preview.1) | [0.3 test guide](TESTING-0.3.0-preview.1.en.md)
+
+### Getting started
 
 1. Extract the entire ZIP into a separate folder.
 2. Run `OPCTagLab.exe`. Keep the DLL files next to it. The .NET runtime is included.
@@ -73,11 +81,19 @@ This repository hosts ready-to-run builds. Under **Assets**, choose the file nam
 
 Портативное приложение для Windows x64. Инженерный стол подключается к серверам OPC UA в режиме чтения. На вкладке "Стенд" можно запустить локальный OPC UA сервер с ручными значениями и генераторами Ramp, Toggle, Sine, Triangle, Sawtooth, Square и Random. Другие клиенты на этом ПК могут читать сигналы стенда и менять ручные теги с явным разрешением RW. Доступ анонимный, без шифрования. Приложение не записывает данные в ПЛК.
 
-### Скачать
+### Какую версию скачать
+
+**0.2.0-preview.9 остается основной версией для тестирования.** Проверка у пользователей продолжается. Выберите эту версию для обычных испытаний клиента и стенда.
 
 **[Скачать OPCTagLab 0.2.0-preview.9 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.2.0-preview.9/OPCTagLab-win-x64-0.2.0-preview.9.zip)**
 
 [Описание сборки и контрольная сумма](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.2.0-preview.9) | [Все версии](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases) | [Инструкция по проверке](TESTING-0.2.0-preview.9.ru.md)
+
+**0.3.0-preview.1 находится в разработке.** Выберите ее, если хотите проверить поиск по справке, контекстную помощь по F1 и иллюстрации. Распакуйте в отдельную папку и используйте копии проектов.
+
+[Скачать 0.3.0-preview.1 для Windows x64 (ZIP)](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/download/v0.3.0-preview.1/OPCTagLab-win-x64-0.3.0-preview.1.zip) | [Описание и SHA-256](https://github.com/AlexandrZorin/OPCTagLab-Releases/releases/tag/v0.3.0-preview.1) | [Инструкция для 0.3](TESTING-0.3.0-preview.1.ru.md)
+
+### Запуск
 
 1. Распакуйте ZIP целиком в отдельную папку.
 2. Запустите `OPCTagLab.exe`. Оставьте DLL рядом с приложением. Устанавливать .NET отдельно не нужно.
